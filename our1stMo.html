@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 1st Monthsary ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    height:100vh;
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(-45deg,#ff758c,#ff7eb3,#fad0c4,#ffd1dc);
+    background-size:400% 400%;
+    animation:bgMove 12s ease infinite;
+    position:relative;
+}
+
+@keyframes bgMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* Floating Glass Card */
+
+.card{
+    width:92%;
+    max-width:720px;
+    max-height:90vh;
+    overflow-y:auto;
+
+    padding:35px;
+
+    text-align:center;
+
+    background:rgba(255,255,255,.18);
+    backdrop-filter:blur(18px);
+
+    border-radius:30px;
+
+    border:1px solid rgba(255,255,255,.35);
+
+    color:white;
+
+    box-shadow:
+    0 15px 40px rgba(255,77,109,.25),
+    0 0 25px rgba(255,255,255,.15);
+
+    animation:floatCard 4s ease-in-out infinite;
+
+    z-index:2;
+}
+
+.card::-webkit-scrollbar{
+    width:6px;
+}
+
+.card::-webkit-scrollbar-thumb{
+    background:#ff6b8a;
+    border-radius:10px;
+}
+
+@keyframes floatCard{
+
+0%,100%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-8px);
+}
+
+}
+
+/* Heading */
+
+h1{
+    font-size:42px;
+    margin-bottom:10px;
+    text-shadow:0 0 15px rgba(255,255,255,.8);
+}
+
+h1::after{
+    content:" 💖";
+}
+
+h2{
+    margin-top:10px;
+    color:#fffafc;
+    font-weight:500;
+}
+
+/* Bible Verse */
+
+.quote{
+    margin-top:25px;
+    font-size:18px;
+    line-height:1.8;
+    color:#fff;
+    font-style:italic;
+}
+
+.quote b{
+    display:block;
+    margin-top:10px;
+}
+
+/* Button */
+
+button{
+    margin-top:30px;
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:linear-gradient(45deg,#ff4d6d,#ff7aa2);
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+    box-shadow:
+    0 10px 25px rgba(255,77,109,.45);
+}
+
+button:hover{
+
+transform:translateY(-4px) scale(1.05);
+
+box-shadow:
+0 12px 30px rgba(255,77,109,.6);
+
+}
+
+/* Letter */
+
+#letter{
+
+display:none;
+
+margin-top:30px;
+
+padding:25px;
+
+border-radius:20px;
+
+background:rgba(255,255,255,.12);
+
+text-align:left;
+
+line-height:1.9;
+
+font-size:17px;
+
+animation:fade .8s;
+
+}
+
+@keyframes fade{
+
+from{
+opacity:0;
+transform:translateY(20px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+/* Floating Hearts */
+
+.heart{
+
+position:absolute;
+
+color:rgba(255,255,255,.8);
+
+animation:floatHeart linear infinite;
+
+user-select:none;
+
+}
+
+@keyframes floatHeart{
+
+0%{
+transform:translateY(100vh) scale(.5);
+opacity:0;
+}
+
+20%{
+opacity:1;
+}
+
+100%{
+transform:translateY(-120px) scale(1.8);
+opacity:0;
+}
+
+}
+
+/* Mobile */
+
+@media(max-width:600px){
+
+.card{
+padding:25px;
+}
+
+h1{
+font-size:30px;
+}
+
+h2{
+font-size:22px;
+}
+
+.quote{
+font-size:16px;
+}
+
+#letter{
+font-size:16px;
+}
+
+button{
+width:100%;
+font-size:17px;
+}
+
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="card">
+
+<h1>Happy 1st Monthsary, Dear!</h1>
+
+<h2 id="months"></h2>
+
+<div class="quote">
+"Love is patient, love is kind. It does not envy, it does not boast, it is not proud."
+<b>— 1 Corinthians 13:4–7 ❤️</b>
+</div>
+
+<button onclick="showLetter()">
+💌 Open My Simple Letter
+</button>
+
+<div id="letter">
+
+<p>
+Hello My HoneybunchSugarplumPlumEggPieBukopie! 🥺❤️
+</p>
+
+<br>
+
+<p>
+Happy 1st Monthsary, my Dear! 🌹
+</p>
+
+<br>
+
+<p>
+I don't even know how to start, hehe, but I just want to thank you for everything, baby. Ang bilis ng panahon, 'no? Isang buwan na agad tayo. 
+</p>
+
+<br>
+
+<p>
+Naalala ko pa yung araw na tinanong mo ako kung bakit hindi na lang ako mag-jump. HAHAHAHA. Grabe, hindi talaga ako makapaniwala, baby. Feeling ko we've been together in another universe because of the way we talk, laugh, and understand each other. Basta sobrang saya kong nakilala kita, Abi. 
+</p>
+
+<br>
+
+<p>
+No matter how many months pass, I will always choose you every single day. You are my happiness, my peace, my safe place, and my greatest blessing.
+</p>
+
+<br>
+
+<p>
+Thank you for every smile, every laugh, every late-night conversation, every "good morning," every "good night," and every unforgettable memory we've made together.
+</p>
+
+<br>
+
+<p>
+I know we won't always have perfect days, but I promise that my love for you will always remain. I'll always choose us, no matter what.
+</p>
+
+<br>
+
+<p>
+I pray that this beautiful story of ours never ends. I can't wait for more monthsaries, anniversaries, adventures, hugs, laughs, and dreams with you.
+</p>
+
+<br>
+
+<p>
+I will always love you until the scientists find the edge of the universe. 
+</p>
+
+<br>
+
+<h3 style="text-align:center;">
+Forever Yours,<br><br>
+Your Man, Jhon!
+</h3>
+
+</div>
+
+</div>
+
+<script>
+
+// Anniversary Date
+
+const start = new Date("2026-06-26");
+const today = new Date();
+
+let months =
+(today.getFullYear()-start.getFullYear())*12 +
+(today.getMonth()-start.getMonth());
+
+if(today.getDate()<start.getDate()){
+months--;
+}
+
+document.getElementById("months").innerHTML =
+"Together for <b>" +
+months +
+" Month" +
+(months!=1?"s":"") +
+"</b> 💕";
+
+function showLetter(){
+
+const letter=document.getElementById("letter");
+
+if(letter.style.display==="block"){
+
+letter.style.display="none";
+
+}else{
+
+letter.style.display="block";
+
+}
+
+}
+
+// Floating Hearts
+
+for(let i=0;i<45;i++){
+
+const heart=document.createElement("div");
+
+heart.className="heart";
+
+const hearts=["❤","💕","💖","💗","💞"];
+
+heart.innerHTML=hearts[Math.floor(Math.random()*hearts.length)];
+
+heart.style.left=Math.random()*100+"%";
+
+heart.style.fontSize=(16+Math.random()*24)+"px";
+
+heart.style.animationDuration=(5+Math.random()*6)+"s";
+
+heart.style.animationDelay=Math.random()*5+"s";
+
+document.body.appendChild(heart);
+
+}
+
+</script>
+
+</body>
+</html>
